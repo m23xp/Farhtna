@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <rect width="1200" height="1200" fill="#FBF6EC"/>
+  <g fill="none" stroke="#C6A15B" stroke-width="44">
+    <circle cx="430" cy="470" r="210"/>
+  </g>
+  <g fill="none" stroke="#C6A15B" stroke-width="48">
+    <circle cx="770" cy="470" r="210"/>
+  </g>
+  <g fill="none" stroke="#EAD3C8" stroke-width="40">
+    <circle cx="770" cy="470" r="210"/>
+  </g>
+  <g fill="#F3E6C8" stroke="#C6A15B" stroke-width="5">
+    <path d="M700 215 L840 215 L795 300 L745 300 Z"/>
+    <path d="M745 300 L770 355 L795 300 Z"/>
+  </g>
+  <g stroke="#C6A15B" stroke-width="4" fill="none">
+    <line x1="735" y1="215" x2="760" y2="300"/>
+    <line x1="805" y1="215" x2="780" y2="300"/>
+    <line x1="700" y1="255" x2="840" y2="255"/>
+  </g>
+  <path d="M600 600 C 584 582, 552 552, 552 518 C 552 496, 573 482, 590 495 C 596 500, 599 507, 600 512 C 601 507, 604 500, 610 495 C 627 482, 648 496, 648 518 C 648 552, 616 582, 600 600 Z" fill="#C6A15B"/>
+  <text x="600" y="820" text-anchor="middle" font-family="Cairo, 'Noto Sans Arabic', sans-serif" font-size="150" font-weight="700" fill="#1E3A30">فرحتنا</text>
+  <text x="600" y="900" text-anchor="middle" font-family="Cairo, 'Noto Sans Arabic', sans-serif" font-size="42" fill="#8A6D3B">دعوة تليق بفرحتك</text>
+  <text x="600" y="960" text-anchor="middle" font-family="Cairo, sans-serif" font-size="30" letter-spacing="6" fill="#6B6B6B">FARHATNA</text>
+</svg>
